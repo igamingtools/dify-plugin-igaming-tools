@@ -1,0 +1,39 @@
+version: 0.0.1
+type: plugin
+author: igamingtools
+name: igaming_tools
+label:
+  en_US: iGaming Tools
+description:
+  en_US: >-
+    Slot game data for Dify agents and workflows: search slots by RTP, volatility, mechanic and bonus buy, read a slot's
+    RTP versions and bonus buy costs, look up studios and their licensing, gambling regulators and industry news.
+icon: icon.svg
+icon_dark: icon-dark.svg
+resource:
+  memory: 268435456
+  permission: {}
+plugins:
+  tools:
+    - provider/igaming_tools.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: 1.7.0
+created_at: 2026-12-10T12:00:00Z
+privacy: PRIVACY.md
+repo: https://github.com/igamingtools/dify-plugin-igaming-tools
+contact: hello@i-gaming.tools
+network:
+  domains:
+    - i-gaming.tools
+verified: false
+tags:
+  - business
+  - news
